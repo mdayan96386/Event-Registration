@@ -31,8 +31,7 @@ A RESTful API to manage events and user registrations. Users can create events, 
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-url>
-cd <project-folder>
+git clone https://github.com/mdayan96386/Event-Registration
 
 2. Install dependencies:
 
